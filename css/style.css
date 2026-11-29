@@ -55,6 +55,9 @@ h2::after {
 .site-header {
     display: flex;
     flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
@@ -376,3 +379,59 @@ site-footer p { margin: 4px 0; }
   .hero-wave { height: 44px; }
   .brand-name { font-size: 1.15rem; }
 }
+
+.gallery-intro {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.gallery-intro h1 { color: #3B2A20; font-size: 3rem; margin: 0 0 10px; }
+.gallery-sub { max-width: 560px; margin: 0 auto; }
+
+.gallery-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.gallery-section h2 { text-align: center; color: #3B2A20; margin-bottom: 24px; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  overflow: hidden;
+  background-color: #fff;
+  border-radius: 12px;
+  border-bottom: 4px solid #6B8F71;
+  box-shadow: 0 2px 8px rgba(59, 42, 32, 0.15);
+}
+
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery-grid figure:hover img { transform: scale(1.06); }
+
+.gallery-grid figcaption {
+  padding: 12px;
+  text-align: center;
+  font-weight: 700;
+  color: #3B2A20;
+}
+
+.gallery-cta {
+  text-align: center;
+  padding: 50px 20px 70px;
+  background-color: #C98B4B;
+}
+
+.gallery-cta h2 { margin-top: 0; color: #2B2522; }
