@@ -18,19 +18,7 @@ h1, h2, h3 {
 
 a { color: #3B2A20; }
 
-.container {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
 
-a { color: #3B2A20; }
-
-.container {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
 
 section { padding: 56px 0; }
 
@@ -164,7 +152,9 @@ h2::after {
     justify-content: center;
     align-items: center;
     gap: 12px;
+    margin-top: 20px;
 }
+
 .btn{
     display: inline-block;
     padding: 12px 24px;
@@ -337,6 +327,140 @@ h2::after {
 
 @media (max-width: 600px){
     .specials-inner{ flex-direction: column; text-align: center;}
+
+}
+ 
+
+.menu-page {
+    width: 700px;
+    min-height: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #f8f4ee;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+ 
+.menu-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #3B2A20;
+    margin-bottom: 10px;
+}
+
+.page-sub {
+    text-align: center;
+    margin-bottom: 30px;
+}
+ 
+.menu-group { margin-bottom: 25px; }
+ 
+.menu-group h3 {
+    color: #3B2A20;
+    border-bottom: 2px solid #C98B4B;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+ 
+.menu-items { list-style: none; margin: 0; padding: 0; }
+ 
+.menu-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px dashed #C98B4B;
+}
+ 
+.menu-items strong { 
+    color: #3B2A20; 
+    font-size: 1.1rem; 
+}
+.menu-items p {
+    margin: 5px 0 0; 
+    color: #555;
+}        
+.price { 
+    font-weight: bold; 
+    color: #3B2A20; 
+    white-space: nowrap; }
+ 
+.menu-note {
+    text-align: center;
+    margin-top: 30px;
+    font-style: italic;
+    color: #666;
+}
+
+.reservation-form{
+    max-width:600px;
+    margin:50px auto;
+    padding:30px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.reservation-form h2{
+    text-align:center;
+    color:#3B2A20;
+    margin-bottom:20px;
+}
+
+.reservation-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.reservation-form input,
+.reservation-form textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.reservation-form button{
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#4A2F21;
+    color:white;
+    cursor:pointer;
+}
+
+.order-form{
+    max-width:600px;
+    margin:50px auto;
+    padding:30px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.order-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.order-form button{
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#C98B4B;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
 }
 
 .contact { text-align: center;}
