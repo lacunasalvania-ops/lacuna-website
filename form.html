@@ -17,7 +17,7 @@
             <nav>
                 <ul class="nav-list">
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="index.html#menu">Menu</a></li>
+                    <li><a href="menu.html">Menu</a></li>
                     <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="form.html#reserve">Reserve</a></li>
                     <li><a href="form.html#order">Order</a></li>
@@ -97,8 +97,26 @@
         <footer class="site-footer">
             <div class="'container">
                 <p>RL Café & Tea · Kibawe, Bukidnon.</p>
-            </div> Bukidnon · <a href="0991-837-8493">0991-837-8493</a> </p>
+            </div> Bukidnon · <a href="+639918378493">+639918378493</a> </p>
                 <p>© 2026 RL Café
         </footer>
+
+        <script>
+            document.querySelectorAll('form').forEach(form => {
+                
+                form.addEventListener('submit', e => {
+
+                    e.preventDefault();
+
+                    const msg = form.querySelector('.status') || form.appendChild(document.createElement('p'));
+                    msg.className = 'status';
+                    msg.textContent = form.closest('#order')
+
+                        ? '✅ Order received. Status: Pending'
+                        : '✅ Table request received. Status: Pending';
+                    form.reset();
+                  });
+                });
+        </script>
     </body>
 </html>
